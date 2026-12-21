@@ -179,3 +179,5 @@ $('#reset-progress').addEventListener('click', () => {
 });
 
 init();
+
+if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js');
