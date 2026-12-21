@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Кубик 2x2x2: пошаговая сборка</title>
+</head>
+<body>
+  <h1>Кубик 2x2x2: пошаговая сборка</h1>
+  <ol id="stages"></ol>
+  <p>Инструкция: <a href="https://cccstore.ru/school/kubik-rubika-2x2x2/beginners-2x2x2/">cccstore.ru</a></p>
+  <script>
+    fetch('data/stages.json').then(r => r.json()).then(d => {
+      const ol = document.getElementById('stages');
+      d.stages.forEach(s => { const li = document.createElement('li'); li.textContent = s.title; ol.appendChild(li); });
+    });
+  </script>
+</body>
+</html>
