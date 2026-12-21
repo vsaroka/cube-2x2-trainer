@@ -2,18 +2,37 @@
 <html lang="ru">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#1d2433">
   <title>Кубик 2x2x2: пошаговая сборка</title>
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-  <h1>Кубик 2x2x2: пошаговая сборка</h1>
-  <ol id="stages"></ol>
-  <p>Инструкция: <a href="https://cccstore.ru/school/kubik-rubika-2x2x2/beginners-2x2x2/">cccstore.ru</a></p>
-  <script>
-    fetch('data/stages.json').then(r => r.json()).then(d => {
-      const ol = document.getElementById('stages');
-      d.stages.forEach(s => { const li = document.createElement('li'); li.textContent = s.title; ol.appendChild(li); });
-    });
-  </script>
+  <header>
+    <h1>Кубик 2x2x2</h1>
+    <span id="progress-text"></span>
+  </header>
+  <nav id="steps" aria-label="Этапы"></nav>
+
+  <section class="viewer">
+    <div id="cube" aria-label="3D-кубик, его можно вращать пальцем"></div>
+    <div id="formula"></div>
+    <div id="player">
+      <button id="restart" title="Сначала">⏮</button>
+      <button id="prev" title="Ход назад">◀</button>
+      <button id="play" title="Играть">▶</button>
+      <button id="next" title="Ход вперёд">▶|</button>
+      <label class="speed">Скорость <input id="speed" type="range" min="0.25" max="2" step="0.25" value="1"></label>
+    </div>
+    <p class="hint small">Кубик можно вращать пальцем.</p>
+  </section>
+
+  <main id="stage"></main>
+
+  <footer>
+    Инструкция: <a href="https://cccstore.ru/school/kubik-rubika-2x2x2/beginners-2x2x2/" target="_blank" rel="noopener">cccstore.ru, метод для начинающих</a>
+    · <button id="reset-progress" class="link">Начать заново</button>
+  </footer>
+  <script type="module" src="js/app.js"></script>
 </body>
 </html>

@@ -13,18 +13,34 @@
         "Двойка (R2): поворот на пол-оборота.",
         "Во время формулы кубик держим неподвижно, крутятся только грани."
       ],
-      "video": { "youtube": "h0AjfcCVLGw", "mp4": "https://cccstore.ru/upload/youtube/h0AjfcCVLGw.mp4", "title": "Язык вращений кубика Рубика" },
+      "video": {
+        "youtube": "h0AjfcCVLGw",
+        "mp4": "https://cccstore.ru/upload/youtube/h0AjfcCVLGw.mp4",
+        "title": "Язык вращений кубика Рубика"
+      },
       "link": "https://cccstore.ru/school/kubik-rubika-3x3x3/notatsiya/",
-      "check": "Я понимаю, что означают R, U, R' и U'."
+      "check": "Я понимаю, что означают R, U, R' и U'.",
+      "whiteUp": false
     },
     {
       "id": "pifpaf",
       "title": "Формула «пиф-паф»",
       "goal": "Выучить основную формулу метода.",
-      "algorithms": [{ "name": "Пиф-паф", "moves": "R U R' U'" }],
-      "text": ["Тренировка: на собранном кубике повторите пиф-паф 6 раз, кубик снова соберётся."],
-      "diagrams": ["3lSrvmBRmobCwOkP.svg", "NaWY1PNaNsIfSCD1.svg"],
-      "check": "После 6 повторов пиф-пафа кубик снова собран."
+      "algorithms": [
+        {
+          "name": "Пиф-паф",
+          "moves": "R U R' U'"
+        }
+      ],
+      "text": [
+        "Тренировка: на собранном кубике повторите пиф-паф 6 раз, кубик снова соберётся."
+      ],
+      "diagrams": [
+        "3lSrvmBRmobCwOkP.svg",
+        "NaWY1PNaNsIfSCD1.svg"
+      ],
+      "check": "После 6 повторов пиф-пафа кубик снова собран.",
+      "whiteUp": false
     },
     {
       "id": "layer1",
@@ -36,14 +52,42 @@
         "Если угол застрял внизу не на своём месте: поставьте его вниз спереди справа, сделайте пиф-паф один раз, чтобы поднять его наверх, и вставьте заново."
       ],
       "cases": [
-        { "when": "Угол вверху спереди справа, белый смотрит вправо", "moves": "R U R' U'", "repeat": 1 },
-        { "when": "Угол вверху спереди справа, белый смотрит вверх", "moves": "R U R' U'", "repeat": 3 },
-        { "when": "Угол вверху спереди справа, белый смотрит на вас", "moves": "R U R' U'", "repeat": 5 },
-        { "when": "Угол внизу спереди справа, белый смотрит вправо", "moves": "R U R' U'", "repeat": 2 },
-        { "when": "Угол внизу спереди справа, белый смотрит на вас", "moves": "R U R' U'", "repeat": 4 }
+        {
+          "when": "Угол вверху спереди справа, белый смотрит вправо",
+          "moves": "R U R' U'",
+          "repeat": 1
+        },
+        {
+          "when": "Угол вверху спереди справа, белый смотрит вверх",
+          "moves": "R U R' U'",
+          "repeat": 3
+        },
+        {
+          "when": "Угол вверху спереди справа, белый смотрит на вас",
+          "moves": "R U R' U'",
+          "repeat": 5
+        },
+        {
+          "when": "Угол внизу спереди справа, белый смотрит вправо",
+          "moves": "R U R' U'",
+          "repeat": 2
+        },
+        {
+          "when": "Угол внизу спереди справа, белый смотрит на вас",
+          "moves": "R U R' U'",
+          "repeat": 4
+        }
       ],
-      "diagrams": ["biEF8EjHbn2wk_Nx.svg", "hVdj979qYdViryfg.svg", "J567OC4jeyAU0a24.svg", "ZXZyhxSjTBKaeeQ8.svg", "YCnikzCNTpRYzRCR.svg", "ecKHK0J8Ywi7tIa9.svg"],
-      "check": "Белая грань собрана внизу, и на каждой боковой грани два нижних цвета совпадают."
+      "diagrams": [
+        "biEF8EjHbn2wk_Nx.svg",
+        "hVdj979qYdViryfg.svg",
+        "J567OC4jeyAU0a24.svg",
+        "ZXZyhxSjTBKaeeQ8.svg",
+        "YCnikzCNTpRYzRCR.svg",
+        "ecKHK0J8Ywi7tIa9.svg"
+      ],
+      "check": "Белая грань собрана внизу, и на каждой боковой грани два нижних цвета совпадают.",
+      "whiteUp": false
     },
     {
       "id": "yellow",
@@ -54,25 +98,64 @@
         "Нужный угол подводите поворотом только нижнего слоя (D), весь кубик не поворачивайте."
       ],
       "cases": [
-        { "when": "Жёлтый смотрит вправо", "moves": "R U R' U'", "repeat": 2 },
-        { "when": "Жёлтый смотрит на вас", "moves": "R U R' U'", "repeat": 4 }
+        {
+          "when": "Жёлтый смотрит вправо",
+          "moves": "R U R' U'",
+          "repeat": 2
+        },
+        {
+          "when": "Жёлтый смотрит на вас",
+          "moves": "R U R' U'",
+          "repeat": 4
+        }
       ],
-      "algorithms": [{ "name": "Пример для двух углов", "moves": "(R U R' U')×2 D (R U R' U')×4" }],
-      "diagrams": ["YaVnfH73oTotvQ2N.svg", "GSKvwJeibjOFojL-.svg", "_aCk0Vm8y3gBAGOq.svg", "YXXPoQtJkfzx0Juw.svg"],
-      "check": "Белая грань сверху собрана, жёлтая грань снизу полностью жёлтая."
+      "algorithms": [
+        {
+          "name": "Пример для двух углов",
+          "moves": "(R U R' U')×2 D (R U R' U')×4"
+        }
+      ],
+      "diagrams": [
+        "YaVnfH73oTotvQ2N.svg",
+        "GSKvwJeibjOFojL-.svg",
+        "_aCk0Vm8y3gBAGOq.svg",
+        "YXXPoQtJkfzx0Juw.svg"
+      ],
+      "check": "Белая грань сверху собрана, жёлтая грань снизу полностью жёлтая.",
+      "whiteUp": true
     },
     {
       "id": "corners",
       "title": "Этап 3. Расстановка углов",
       "goal": "Жёлтый сверху, белый снизу. Расставить верхние углы и собрать кубик.",
-      "text": ["Ищите «фары»: две одинаковые наклейки рядом на одной стороне верхнего слоя."],
-      "cases": [
-        { "when": "Фары на одной стороне: держите их слева", "moves": "R U R' U' R' F R2 U' R' U' R U R' F'", "repeat": 1, "note": "Если верх не совпал с низом, доверните верхний слой." },
-        { "when": "Фар нет нигде", "moves": "R U R' U' R' F R2 U' R' U' R U R' F' U2 R U R' U' R' F R2 U' R' U' R U R' F'", "repeat": 1 },
-        { "when": "Фары на всех четырёх сторонах", "moves": "", "repeat": 0, "note": "Формула не нужна, доверните верхний слой." }
+      "text": [
+        "Ищите «фары»: две одинаковые наклейки рядом на одной стороне верхнего слоя."
       ],
-      "diagrams": ["TvyLUu6WhO92s4F1.svg", "GYfvOzx_wInIEIx6.svg"],
-      "check": "Кубик полностью собран: каждая грань одного цвета."
+      "cases": [
+        {
+          "when": "Фары на одной стороне: держите их слева",
+          "moves": "R U R' U' R' F R2 U' R' U' R U R' F'",
+          "repeat": 1,
+          "note": "Если верх не совпал с низом, доверните верхний слой."
+        },
+        {
+          "when": "Фар нет нигде",
+          "moves": "R U R' U' R' F R2 U' R' U' R U R' F' U2 R U R' U' R' F R2 U' R' U' R U R' F'",
+          "repeat": 1
+        },
+        {
+          "when": "Фары на всех четырёх сторонах",
+          "moves": "",
+          "repeat": 0,
+          "note": "Формула не нужна, доверните верхний слой."
+        }
+      ],
+      "diagrams": [
+        "TvyLUu6WhO92s4F1.svg",
+        "GYfvOzx_wInIEIx6.svg"
+      ],
+      "check": "Кубик полностью собран: каждая грань одного цвета.",
+      "whiteUp": false
     }
   ]
 }
